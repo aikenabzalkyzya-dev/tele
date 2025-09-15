@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telegram Clone</title>
+  <style>
+    body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.container {
+  max-width: 430px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+header {
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  
+}
+
+.izm {
+  color: #e91e63;
+  font-weight: bold;
+  margin: 0;
+}
+
+.chat {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.photo img {
+  border-radius: 70%;
+}
+
+.icons img {
+  margin-left: 10px;
+}
+
+.search {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.search button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  font-size: 14px;
+}
+
+.chats {
+  padding: 10px 0;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  border-bottom: 1px solid #eee;
+  background-color: #fff;
+  transition: background 0.2s;
+}
+
+.user:hover {
+  background-color: #f9f9f9;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 12px;
+  background-color: #eee;
+}
+
+.text {
+  flex: 1;
+  overflow: hidden;
+}
+
+.text h3 {
+  font-size: 16px;
+  margin: 0;
+  color: #222;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.text p {
+  margin: 4px 0 0;
+  color: #666;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.time {
+  font-size: 12px;
+  color: #888;
+  margin-left: 10px;
+  white-space: nowrap;
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <p class="izm">Изм.</p>
+
+      <div class="photo">
+        <img src="images/telegram.jpg" class="photo-1" width="30px" height="30px">
+      </div>
+
+      <p class="chat">Чаты</p>
+
+      <div class="icons">
+        <img src="images/добавить.png" width="27px" height="27px">
+        <img src="images/заметки-50.png" width="27px" height="27px">
+      </div>
+
+      <div class="search">
+        <button>Поиск</button>
+      </div>
+    </header>
+
+    <div class="chats">
+      <div class="user">
+        <img src="images/jihc.girlsjpg.jpg" alt="Photo" class="avatar">
+        <div class="text">
+          <h3>Jihc girls chat</h3>
+          <p><strong>Aliya Shalkharkyzy:</strong> Этюдка кеші...</p>
+        </div>
+        <span class="time">20:22</span>
+      </div>
+
+      <div class="user">
+        <img src="images/math.jpg" alt="Photo" class="avatar">
+        <div class="text">
+          <h3>1F1 monkeys</h3>
+          <p>📷 .: Фотография</p>
+        </div>
+        <span class="time">пн</span>
+      </div>
+
+      <div class="user">
+        <img src="images/my.jpg" alt="Photo" class="avatar">
+        <div class="text">
+          <h3>💘</h3>
+          <p>http://aikenabzalkyzya-dev.github.io/</p>
+        </div>
+        <span class="time">вт</span>
+      </div>
+
+      <div class="user">
+        <img src="images/abla.jpg" alt="Photo" class="avatar">
+        <div class="text">
+          <h3>Peaceful life✨</h3>
+          <p>Кейде өзімнің музыкалық вкусымды түсінбеймін😂 Біресе Садраддин А...</p>
+        </div>
+        <span class="time">22.07</span>
+      </div>
+
+      <div class="user">
+        <img src="images/IMG_8164.jpg" alt="Photo" class="avatar">
+        <div class="text">
+          <h3>2F1 web 25/26</h3>
+          <p><strong>Zhansaya Tazhibayeva:</strong> Видеосообщ...</p>
+        </div>
+        <span class="time">20:11</span>
+      </div>
+
+      <div class="user">
+        <img src="images/english.jpg" alt="Photo" class="avatar">
+        <div class="text">
+          <h3>English RAZVIT</h3>
+          <p>📊 ❓ -ness превращает прилагательное в ...</p>
+        </div>
+        <span class="time">19:40</span>
+      </div>
+
+      <div class="user">
+        <img src="images/IMG_8165.jpg" alt="Photo" class="avatar">
+        <div class="text">
+          <h3>Girls 2nd course✨</h3>
+          <p><strong>Zhanbota:</strong> Жүргізушілер Ойын 1 Жанбо...</p>
+        </div>
+        <span class="time">17:59</span>
+      </div>
+
+      <div class="user">
+        <img src="images/IMG_8165.jpg" alt="Photo" class="avatar">
+        <div class="text">
+          <h3>Safiyanur</h3>
+          <p>окее</p>
+        </div>
+        <span class="time">17:21</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
